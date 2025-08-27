@@ -1,13 +1,13 @@
 # 👋 Hi, I'm Mohammed Zaid!
 
 🎓 **Computer Science & Engineering Student**  
-🌱 Passionate about Web Development & Artificial Intelligence
+🌱 Passionate about Web Development & aspiring flutter developer
 
 ---
 
 ## 🧑‍💻 About Me
 
-I'm a driven Computer Science and Engineering student who loves building impactful web applications and exploring the potential of AI. I enjoy solving real-world problems through technology and am always eager to learn and grow!
+I'm a driven Computer Science and Engineering student who loves building impactful web applications . I enjoy solving real-world problems through technology and am always eager to learn and grow!
 
 ---
 
@@ -34,7 +34,7 @@ I'm a driven Computer Science and Engineering student who loves building impactf
 - **Mental Health Journal**  
   A web app where patients can manually record their mental health entries and doctors can remotely monitor patient progress, supporting better communication and well-being.
 
-- **AI Projects**  
+- **AI Project**  
   Exploring and building practical solutions using Artificial Intelligence.
 
 ---
@@ -46,7 +46,7 @@ I'm a driven Computer Science and Engineering student who loves building impactf
 
 ---
 
-> “Code is like humor. When you have to explain it, it’s bad.” – Cory House
+> “Code is like humor. When you have to explain it, it’s bad.” 
 
 <!--
 **mzaid212005/mzaid212005** is a ✨ special ✨ repository because its README.md (this file) appears on your GitHub profile.
